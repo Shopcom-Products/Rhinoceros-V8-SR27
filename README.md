@@ -12,7 +12,7 @@ https://www.shopcom.tn/product/rhinoceros-v8-sr27/
 Product Price : 1,102 $
 
 Payment :
-https://www.shopcom.tn/payment
+https://www.shopcom.tn/payments
 
 Website :
 https://www.shopcom.tn
